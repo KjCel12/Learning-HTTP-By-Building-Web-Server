@@ -1,4 +1,4 @@
-## Web Server
+# Web Server
 
 A lightweight, high-performance HTTP web server built from scratch with Node.js using ES Modules (ESM), supporting dynamic MIME type resolution and custom 404 error handling.
 
